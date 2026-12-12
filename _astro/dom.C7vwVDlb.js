@@ -1,0 +1,1 @@
+function e(e){let t=document.querySelector(e);if(!t)throw Error(`Missing required element ${e}`);return t}export{e as t};
